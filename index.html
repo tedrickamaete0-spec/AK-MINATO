@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Akara & Moi Moi | Fresh Nigerian Food Delivery</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <div class="logo">
+            <div class="logo-icon">🍲</div>
+
+            <div>
+                <h2>Akara <span>&</span> Moi Moi</h2>
+                <small>DELIVERY</small>
+            </div>
+        </div>
+
+        <nav class="desktop-nav">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#orders">Orders</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <button class="theme-btn" id="themeBtn">
+                🌙
+            </button>
+
+            <button class="cart-button" id="cartButton">
+                🛒
+                <span id="cartCount">0</span>
+            </button>
+
+            <button class="order-btn" onclick="scrollToMenu()">
+                Order Now
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MOBILE HEADER ================= -->
+    <div class="mobile-header">
+
+        <button id="mobileMenuBtn" class="icon-btn">
+            ☰
+        </button>
+
+        <div class="mobile-logo">
+            🍲
+            <span>Akara & Moi Moi</span>
+        </div>
+
+        <button class="icon-btn" id="mobileCartBtn">
+            🛒
+            <span id="mobileCartCount">0</span>
+        </button>
+
+    </div>
+
+
+    <!-- ================= MOBILE MENU ================= -->
+    <div class="mobile-menu" id="mobileMenu">
+
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About Us</a>
+        <a href="#orders">My Orders</a>
+
+    </div>
+
+
+    <!-- ================= HERO ================= -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="delivery-badge">
+                    🛵 Fast. Fresh. Delicious.
+                </div>
+
+                <h1>
+                    Hot & Fresh
+                    <strong>Akara & Moi Moi</strong>
+                    Delivered To You
+                </h1>
+
+                <p>
+                    Enjoy delicious Nigerian favourites prepared fresh
+                    and delivered straight to your doorstep.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button class="primary-btn" onclick="scrollToMenu()">
+                        Order Now →
+                    </button>
+
+                    <button class="secondary-btn" onclick="scrollToMenu()">
+                        🍽️ View Menu
+                    </button>
+
+                </div>
+
+                <div class="features">
+
+                    <div class="feature">
+                        <span>🛵</span>
+                        <div>
+                            <b>Fast Delivery</b>
+                            <small>Fresh to your doorstep</small>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <span>🌿</span>
+                        <div>
+                            <b>Fresh & Hygienic</b>
+                            <small>Prepared with care</small>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <span>⭐</span>
+                        <div>
+                            <b>Best Quality</b>
+                            <small>Quality ingredients</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <div class="food-circle">
+                    🍘
+                </div>
+
+                <div class="floating-card">
+                    ⭐ 4.9
+                    <small>Customer rating</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= MENU ================= -->
+        <section class="menu-section" id="menu">
+
+            <div class="section-heading">
+
+                <div>
+                    <span>OUR MENU</span>
+                    <h2>Popular Favourites</h2>
+                </div>
+
+                <div class="search-box">
+                    🔍
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search menu..."
+                    >
+                </div>
+
+            </div>
+
+            <div class="category-tabs">
+
+                <button class="category active" data-category="all">
+                    All
+                </button>
+
+                <button class="category" data-category="akara">
+                    Akara
+                </button>
+
+                <button class="category" data-category="moi-moi">
+                    Moi Moi
+                </button>
+
+                <button class="category" data-category="combo">
+                    Combos
+                </button>
+
+                <button class="category" data-category="drinks">
+                    Drinks
+                </button>
+
+            </div>
+
+            <div class="food-grid" id="foodGrid">
+                <!-- JavaScript inserts products -->
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+        <section class="about" id="about">
+
+            <div class="about-content">
+
+                <span>WHY CHOOSE US?</span>
+
+                <h2>
+                    Nigerian favourites,
+                    made with love.
+                </h2>
+
+                <p>
+                    We prepare delicious akara and moi moi using quality
+                    ingredients and traditional recipes. Your food is
+                    prepared fresh for every order.
+                </p>
+
+                <div class="about-stats">
+
+                    <div>
+                        <strong>5K+</strong>
+                        <small>Happy Customers</small>
+                    </div>
+
+                    <div>
+                        <strong>30min</strong>
+                        <small>Average Delivery</small>
+                    </div>
+
+                    <div>
+                        <strong>4.9⭐</strong>
+                        <small>Customer Rating</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ORDERS ================= -->
+        <section class="orders-section" id="orders">
+
+            <div class="section-heading">
+                <div>
+                    <span>DELIVERY</span>
+                    <h2>Ready to order?</h2>
+                </div>
+            </div>
+
+            <div class="delivery-card">
+
+                <h3>📍 Delivery Information</h3>
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input
+                            type="text"
+                            id="customerName"
+                            placeholder="Your name"
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label>Phone Number</label>
+                        <input
+                            type="tel"
+                            id="customerPhone"
+                            placeholder="080..."
+                        >
+                    </div>
+
+                    <div class="input-group full">
+                        <label>Delivery Address</label>
+                        <textarea
+                            id="customerAddress"
+                            placeholder="Enter your delivery address"
+                        ></textarea>
+                    </div>
+
+                </div>
+
+                <button
+                    class="primary-btn checkout-main"
+                    onclick="checkout()"
+                >
+                    Place Order
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= CART SIDEBAR ================= -->
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-panel" id="cartPanel">
+
+        <div class="cart-header">
+
+            <div>
+                <span>YOUR ORDER</span>
+                <h2>My Cart</h2>
+            </div>
+
+            <button id="closeCart" class="close-btn">
+                ✕
+            </button>
+
+        </div>
+
+        <div class="cart-items" id="cartItems">
+
+            <div class="empty-cart">
+                <div>🛒</div>
+                <h3>Your cart is empty</h3>
+                <p>Add something delicious!</p>
+            </div>
+
+        </div>
+
+        <div class="cart-footer">
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <strong id="subtotal">₦0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Delivery</span>
+                <strong id="deliveryFee">₦0</strong>
+            </div>
+
+            <div class="summary-total">
+                <span>Total</span>
+                <strong id="total">₦0</strong>
+            </div>
+
+            <button
+                class="primary-btn full-btn"
+                onclick="checkout()"
+            >
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MOBILE BOTTOM NAV ================= -->
+    <nav class="bottom-nav">
+
+        <a href="#home">
+            <span>⌂</span>
+            Home
+        </a>
+
+        <a href="#menu">
+            <span>☷</span>
+            Menu
+        </a>
+
+        <button onclick="openCart()">
+            <span>🛒</span>
+            Cart
+        </button>
+
+        <a href="#orders">
+            <span>◉</span>
+            Orders
+        </a>
+
+    </nav>
+
+
+    <!-- ================= TOAST ================= -->
+    <div class="toast" id="toast">
+        Added to cart!
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
